@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Metal Prices</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div style="font-size: 45px;font-weight: bold; color: gold;" class="title">
+    اسعار الذهب و الفضة - سبايك الكويت
+    <div class="countdown" id="countdown">15</div>
+  </div>
+
+  <div class="grid">
+    <!-- Box 1: Gold -->
+    <div class="box box1">
+      <div class="header">Gold (24K)</div>
+      <div class="content" id="gold-price">--</div>
+    </div>
+
+
+<!-- Box 2: 22K Gold -->
+<div class="box box2">
+  <div class="header">Gold 22K</div>
+  <div class="content" id="gold22-price">--</div>
+</div>
+
+<!-- Box 3: 21K Gold -->
+<div class="box box3">
+  <div class="header">Gold 21K</div>
+  <div class="content" id="gold21-price">--</div>
+</div>
+
+<!-- Box 4: 18K Gold -->
+<div class="box box4">
+  <div class="header">Gold 18K</div>
+  <div class="content" id="gold18-price">--</div>
+</div>
+
+<!-- Box 5: Custom Calculation -->
+<div class="box box5">
+  <div class="header">USD - OUNCE 31.1 GM</div>
+  <div class="content" id="calculated-price">--</div>
+</div>
+
+    <!-- Box 6: Silver -->
+    <div class="box box6">
+      <div class="header">Silver</div>
+      <div class="content" id="silver-price">--</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
